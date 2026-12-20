@@ -498,7 +498,16 @@ body {
    レスポンシブ
    =========================== */
 
+/* タブレット・小型PC (768px以下) */
 @media (max-width: 768px) {
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .hero {
+        padding: var(--spacing-lg) 0;
+    }
+    
     .hero h1 {
         font-size: 1.75rem;
     }
@@ -508,27 +517,49 @@ body {
     }
     
     .countdown-item {
-        min-width: 60px;
+        min-width: 70px;
         padding: var(--spacing-xs) var(--spacing-sm);
     }
     
     .countdown-value {
-        font-size: 1.5rem;
+        font-size: 1.75rem;
     }
     
     .hero-features {
         gap: var(--spacing-sm);
     }
     
+    .feature-text {
+        font-size: 0.85rem;
+    }
+    
+    .section {
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+    
     .day-header {
         flex-direction: column;
         gap: var(--spacing-sm);
-        align-items: flex-start;
+        align-items: stretch;
+    }
+    
+    .day-header h3 {
+        font-size: 1.1rem;
     }
     
     .route-button {
         width: 100%;
         text-align: center;
+        padding: var(--spacing-sm);
     }
     
     .nav {
@@ -536,13 +567,163 @@ body {
     }
     
     .nav a {
-        font-size: 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+    
+    .checklist-grid {
+        grid-template-columns: 1fr;
     }
 }
 
+/* iPhone・スマホ (480px以下) */
 @media (max-width: 480px) {
+    :root {
+        --spacing-xs: 0.4rem;
+        --spacing-sm: 0.75rem;
+        --spacing-md: 1rem;
+        --spacing-lg: 1.5rem;
+        --spacing-xl: 2rem;
+    }
+    
+    body {
+        font-size: 15px;
+    }
+    
+    .header .container {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+        align-items: center;
+    }
+    
+    .logo {
+        font-size: 1.1rem;
+    }
+    
+    .nav {
+        width: 100%;
+        justify-content: space-around;
+    }
+    
+    .nav a {
+        font-size: 0.8rem;
+    }
+    
+    .hero {
+        padding: var(--spacing-md) 0;
+    }
+    
     .hero h1 {
         font-size: 1.5rem;
+        line-height: 1.3;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-location {
+        font-size: 0.9rem;
+    }
+    
+    .countdown {
+        margin: var(--spacing-md) auto;
+    }
+    
+    .countdown-timer {
+        gap: var(--spacing-xs);
+    }
+    
+    .countdown-item {
+        min-width: 60px;
+        padding: var(--spacing-xs);
+    }
+    
+    .countdown-value {
+        font-size: 1.5rem;
+    }
+    
+    .countdown-label {
+        font-size: 0.75rem;
+    }
+    
+    .hero-features {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+        align-items: center;
+    }
+    
+    .feature-item {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .section-title {
+        font-size: 1.3rem;
+    }
+    
+    .day-card {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .day-content {
+        padding: var(--spacing-sm);
+    }
+    
+    .timeline {
+        padding-left: var(--spacing-md);
+    }
+    
+    .timeline::before {
+        left: 6px;
+    }
+    
+    .timeline-item::before {
+        left: -22px;
+        width: 8px;
+        height: 8px;
+    }
+    
+    .time {
+        min-width: auto;
+        font-size: 0.8rem;
+    }
+    
+    .content {
+        font-size: 0.9rem;
+    }
+    
+    .alert {
+        font-size: 0.85rem;
+        padding: var(--spacing-xs);
+    }
+    
+    .links h4 {
+        font-size: 0.85rem;
+    }
+    
+    .link-button {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+        margin-bottom: var(--spacing-xs);
+        padding: var(--spacing-sm);
+    }
+    
+    .checklist label {
+        font-size: 0.85rem;
+    }
+}
+
+/* iPhone SE・小型スマホ (375px以下) */
+@media (max-width: 375px) {
+    .hero h1 {
+        font-size: 1.3rem;
     }
     
     .countdown-item {
@@ -550,15 +731,69 @@ body {
     }
     
     .countdown-value {
-        font-size: 1.25rem;
+        font-size: 1.3rem;
     }
     
-    .timeline {
-        padding-left: var(--spacing-md);
+    .countdown-label {
+        font-size: 0.7rem;
+    }
+}
+
+/* タッチデバイス用の最適化 */
+@media (hover: none) and (pointer: coarse) {
+    /* タッチターゲットのサイズを大きく */
+    .nav a,
+    .link-button,
+    .route-button,
+    .checklist label {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
     }
     
-    .time {
-        min-width: 50px;
-        font-size: 0.75rem;
+    .checklist input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        margin-right: var(--spacing-sm);
+    }
+    
+    /* スクロールを滑らかに */
+    html {
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    /* テキスト選択を無効化（ボタンなど） */
+    .nav a,
+    .route-button,
+    .link-button {
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+/* 横向き対応（スマホ） */
+@media (max-width: 896px) and (orientation: landscape) {
+    .hero {
+        padding: var(--spacing-md) 0;
+    }
+    
+    .countdown-timer {
+        flex-wrap: nowrap;
+    }
+    
+    .hero-features {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* 高解像度ディスプレイ対応 */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
     }
 }

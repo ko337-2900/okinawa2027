@@ -11,14 +11,14 @@ function updateCountdown() {
         const seconds = Math.floor((diff % (1000 * 60)) / 1000);
 
         document.getElementById('days').textContent = days;
-        document.getElementById('hours').textContent = hours;
-        document.getElementById('minutes').textContent = minutes;
-        document.getElementById('seconds').textContent = seconds;
+        document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+        document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+        document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
     } else {
         document.getElementById('days').textContent = '0';
-        document.getElementById('hours').textContent = '0';
-        document.getElementById('minutes').textContent = '0';
-        document.getElementById('seconds').textContent = '0';
+        document.getElementById('hours').textContent = '00';
+        document.getElementById('minutes').textContent = '00';
+        document.getElementById('seconds').textContent = '00';
     }
 }
 
@@ -42,18 +42,53 @@ document.addEventListener('DOMContentLoaded', function() {
             localStorage.setItem(this.id, this.checked);
         });
     });
-});
+    
+    // スムーズスクロール（ナビゲーション）
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const headerOffset = 70; // ヘッダーの高さ分オフセット
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 
-// スムーズスクロール
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // モバイルでの外部リンクタップ最適化
+    if ('ontouchstart' in window) {
+        document.querySelectorAll('a[target="_blank"]').forEach(link => {
+            link.addEventListener('touchstart', function() {
+                this.style.opacity = '0.7';
             });
-        }
+            link.addEventListener('touchend', function() {
+                this.style.opacity = '1';
+            });
+        });
+    }
+    
+    // 画面サイズの変更を検知してレイアウト調整
+    let resizeTimer;
+    window.addEventListener('resize', function() {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function() {
+            // リサイズ後の処理（必要に応じて追加）
+        }, 250);
+    });
+    
+    // スクロール位置を保存・復元（ページリロード時）
+    if (sessionStorage.getItem('scrollPosition')) {
+        window.scrollTo(0, parseInt(sessionStorage.getItem('scrollPosition')));
+        sessionStorage.removeItem('scrollPosition');
+    }
+    
+    window.addEventListener('beforeunload', function() {
+        sessionStorage.setItem('scrollPosition', window.pageYOffset);
     });
 });
