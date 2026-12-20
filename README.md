@@ -4,7 +4,7 @@
 
 ## 🌐 サイトURL
 
-https://ko337-2900.github.io/okinawa2027/index.html
+https://[あなたのGitHubユーザー名].github.io/okinawa-trip/
 
 ## 📋 旅行概要
 

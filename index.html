@@ -25,6 +25,30 @@
             <h1>沖縄家族旅行プラン</h1>
             <p class="hero-subtitle">2027年4月28日～5月2日（4泊5日）</p>
             <p class="hero-location">カヌチャベイホテル&ヴィラズ</p>
+            
+            <!-- カウントダウンタイマー -->
+            <div class="countdown">
+                <div class="countdown-title">出発まで</div>
+                <div class="countdown-timer">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="days">-</div>
+                        <div class="countdown-label">日</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours">-</div>
+                        <div class="countdown-label">時間</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="minutes">-</div>
+                        <div class="countdown-label">分</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds">-</div>
+                        <div class="countdown-label">秒</div>
+                    </div>
+                </div>
+            </div>
+            
             <div class="hero-features">
                 <div class="feature-item">
                     <div class="feature-icon">🏖️</div>
@@ -71,6 +95,57 @@
         </div>
     </section>
 
+    <!-- フォトギャラリー -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">訪問スポット</h2>
+            <div class="photo-gallery">
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=400&fit=crop" alt="名護パイナップルパーク">
+                    <div class="photo-info">
+                        <h3>名護パイナップルパーク</h3>
+                        <p>自動カートで巡る南国テーマパーク</p>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1559628376-f3fe5f782a2e?w=600&h=400&fit=crop" alt="沖縄のビーチ">
+                    <div class="photo-info">
+                        <h3>21世紀の森ビーチ</h3>
+                        <p>遠浅で波が穏やか、貝殻拾いに最適</p>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1587213811864-677271d095cf?w=600&h=400&fit=crop" alt="古宇利大橋">
+                    <div class="photo-info">
+                        <h3>古宇利島・古宇利大橋</h3>
+                        <p>全長2kmのエメラルドグリーンの絶景</p>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=600&h=400&fit=crop" alt="やんばるの森">
+                    <div class="photo-info">
+                        <h3>大石林山</h3>
+                        <p>2億年の時を経た巨石と亜熱帯の森</p>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=400&fit=crop" alt="沖縄料理">
+                    <div class="photo-info">
+                        <h3>百年古家 大家</h3>
+                        <p>琉球古民家で味わう沖縄料理</p>
+                    </div>
+                </div>
+                <div class="photo-card">
+                    <img src="https://images.unsplash.com/photo-1583796226474-a04b8f3a46c4?w=600&h=400&fit=crop" alt="カヌチャリゾート">
+                    <div class="photo-info">
+                        <h3>カヌチャベイホテル</h3>
+                        <p>80万坪の広大なリゾート</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- スケジュールセクション -->
     <section id="schedule" class="section">
         <div class="container">
@@ -106,7 +181,8 @@
                     </div>
                     <div class="links">
                         <h4>📍 リンク</h4>
-                        <a href="https://www.google.com/maps/place/%E3%82%AB%E3%83%8C%E3%83%81%E3%83%A3%E3%83%99%E3%82%A4%E3%83%9B%E3%83%86%E3%83%AB%EF%BC%86%E3%83%B4%E3%82%A3%E3%83%A9%E3%82%BA/@26.5483894,128.0750304,17z" target="_blank" class="link-button">カヌチャベイホテル（Google Maps）</a>
+                        <a href="https://www.kanucha.jp/" target="_blank" class="link-button official">カヌチャベイホテル（公式）</a>
+                        <a href="https://www.google.com/maps/place/%E3%82%AB%E3%83%8C%E3%83%81%E3%83%A3%E3%83%99%E3%82%A4%E3%83%9B%E3%83%86%E3%83%AB%EF%BC%86%E3%83%B4%E3%82%A3%E3%83%A9%E3%82%BA/@26.5483894,128.0750304,17z" target="_blank" class="link-button">カヌチャベイホテル（地図）</a>
                     </div>
                 </div>
             </div>
@@ -115,6 +191,7 @@
             <div class="day-card">
                 <div class="day-header">
                     <h3>4月29日（木）パイナップルパーク + ビーチ</h3>
+                    <a href="https://www.google.com/maps/dir/カヌチャベイホテル&ヴィラズ/名護パイナップルパーク/百年古家+大家/21世紀の森ビーチ/カヌチャベイホテル&ヴィラズ" target="_blank" class="route-button">📍 ルート地図を開く</a>
                 </div>
                 <div class="day-content">
                     <div class="timeline">
@@ -153,10 +230,11 @@
                     </div>
                     <div class="links">
                         <h4>📍 リンク</h4>
-                        <a href="https://www.google.com/maps/place/%E3%83%8A%E3%82%B4%E3%83%91%E3%82%A4%E3%83%8A%E3%83%83%E3%83%97%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF/@26.6918624,127.9458621,17z" target="_blank" class="link-button">名護パイナップルパーク</a>
+                        <a href="https://www.nagopine.com/" target="_blank" class="link-button official">名護パイナップルパーク（公式）</a>
+                        <a href="https://www.google.com/maps/place/%E3%83%8A%E3%82%B4%E3%83%91%E3%82%A4%E3%83%8A%E3%83%83%E3%83%97%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF/@26.6918624,127.9458621,17z" target="_blank" class="link-button">パイナップルパーク（地図）</a>
                         <a href="https://www.google.com/maps/place/%E7%99%BE%E5%B9%B4%E5%8F%A4%E5%AE%B6+%E5%A4%A7%E5%AE%B6/@26.6186404,127.9769877,17z" target="_blank" class="link-button">百年古家 大家（地図）</a>
                         <a href="https://tabelog.com/okinawa/A4702/A470201/47000122/" target="_blank" class="link-button secondary">百年古家 大家（食べログ）</a>
-                        <a href="https://www.google.com/maps/place/21%E4%B8%96%E7%B4%80%E3%81%AE%E6%A3%AE%E3%83%93%E3%83%BC%E3%83%81/@26.6075578,127.9770469,17z" target="_blank" class="link-button">21世紀の森ビーチ</a>
+                        <a href="https://www.google.com/maps/place/21%E4%B8%96%E7%B4%80%E3%81%AE%E6%A3%AE%E3%83%93%E3%83%BC%E3%83%81/@26.6075578,127.9770469,17z" target="_blank" class="link-button">21世紀の森ビーチ（地図）</a>
                     </div>
                 </div>
             </div>
@@ -165,6 +243,7 @@
             <div class="day-card">
                 <div class="day-header">
                     <h3>4月30日（金）半潜水式観光船 + 古宇利島</h3>
+                    <a href="https://www.google.com/maps/dir/カヌチャベイホテル&ヴィラズ/もとぶ元気村/きしもと食堂+八重岳店/古宇利島/カヌチャベイホテル&ヴィラズ" target="_blank" class="route-button">📍 ルート地図を開く</a>
                 </div>
                 <div class="day-content">
                     <div class="timeline">
@@ -204,12 +283,12 @@
                     </div>
                     <div class="links">
                         <h4>📍 リンク</h4>
-                        <a href="https://m-piazza.com/motobu-village/" target="_blank" class="link-button">もとぶ元気村（公式・要予約）</a>
+                        <a href="https://m-piazza.com/motobu-village/" target="_blank" class="link-button official">もとぶ元気村（公式・要予約）</a>
                         <a href="https://www.google.com/maps/place/%E3%82%82%E3%81%A8%E3%81%B6%E5%85%83%E6%B0%97%E6%9D%91/@26.6937441,127.8780537,17z" target="_blank" class="link-button">もとぶ元気村（地図）</a>
                         <a href="https://www.google.com/maps/place/%E3%81%8D%E3%81%97%E3%82%82%E3%81%A8%E9%A3%9F%E5%A0%82+%E5%85%AB%E9%87%8D%E5%B2%B3%E5%BA%97/@26.6702719,127.9332862,17z" target="_blank" class="link-button">きしもと食堂（地図）</a>
                         <a href="https://tabelog.com/okinawa/A4702/A470202/47000957/" target="_blank" class="link-button secondary">きしもと食堂（食べログ）</a>
-                        <a href="https://www.google.com/maps/place/%E5%8F%A4%E5%AE%87%E5%88%A9%E5%B3%B6/@26.6929444,127.9622222,14z" target="_blank" class="link-button">古宇利島</a>
-                        <a href="https://www.google.com/maps/place/%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8C%E6%B5%9C/@26.6942953,127.9693894,17z" target="_blank" class="link-button">ティーヌ浜</a>
+                        <a href="https://www.google.com/maps/place/%E5%8F%A4%E5%AE%87%E5%88%A9%E5%B3%B6/@26.6929444,127.9622222,14z" target="_blank" class="link-button">古宇利島（地図）</a>
+                        <a href="https://www.google.com/maps/place/%E3%83%86%E3%82%A3%E3%83%BC%E3%83%8C%E6%B5%9C/@26.6942953,127.9693894,17z" target="_blank" class="link-button">ティーヌ浜（地図）</a>
                     </div>
                 </div>
             </div>
@@ -218,6 +297,7 @@
             <div class="day-card">
                 <div class="day-header">
                     <h3>5月1日（土）やんばるの森探検</h3>
+                    <a href="https://www.google.com/maps/dir/カヌチャベイホテル&ヴィラズ/大石林山/道の駅+ゆいゆい国頭/ネオパークオキナワ/カヌチャベイホテル&ヴィラズ" target="_blank" class="route-button">📍 ルート地図を開く</a>
                 </div>
                 <div class="day-content">
                     <div class="timeline">
@@ -257,9 +337,12 @@
                     </div>
                     <div class="links">
                         <h4>📍 リンク</h4>
-                        <a href="https://www.google.com/maps/place/%E5%A4%A7%E7%9F%B3%E6%9E%97%E5%B1%B1/@26.8653889,128.2461111,15z" target="_blank" class="link-button">大石林山</a>
-                        <a href="https://www.google.com/maps/place/%E9%81%93%E3%81%AE%E9%A7%85+%E3%82%86%E3%81%84%E3%82%86%E3%81%84%E5%9B%BD%E9%A0%AD/@26.7936111,128.1736111,17z" target="_blank" class="link-button">道の駅ゆいゆい国頭</a>
-                        <a href="https://www.google.com/maps/place/%E3%83%8D%E3%82%AA%E3%83%91%E3%83%BC%E3%82%AF%E3%82%AA%E3%82%AD%E3%83%8A%E3%83%AF/@26.6355556,127.9452778,17z" target="_blank" class="link-button">ネオパークオキナワ</a>
+                        <a href="https://www.sekirinzan.com/" target="_blank" class="link-button official">大石林山（公式）</a>
+                        <a href="https://www.google.com/maps/place/%E5%A4%A7%E7%9F%B3%E6%9E%97%E5%B1%B1/@26.8653889,128.2461111,15z" target="_blank" class="link-button">大石林山（地図）</a>
+                        <a href="https://www.yuiyui-k.jp/" target="_blank" class="link-button official">道の駅ゆいゆい国頭（公式）</a>
+                        <a href="https://www.google.com/maps/place/%E9%81%93%E3%81%AE%E9%A7%85+%E3%82%86%E3%81%84%E3%82%86%E3%81%84%E5%9B%BD%E9%A0%AD/@26.7936111,128.1736111,17z" target="_blank" class="link-button">道の駅（地図）</a>
+                        <a href="https://www.neopark.co.jp/" target="_blank" class="link-button official">ネオパークオキナワ（公式）</a>
+                        <a href="https://www.google.com/maps/place/%E3%83%8D%E3%82%AA%E3%83%91%E3%83%BC%E3%82%AF%E3%82%AA%E3%82%AD%E3%83%8A%E3%83%AF/@26.6355556,127.9452778,17z" target="_blank" class="link-button">ネオパーク（地図）</a>
                     </div>
                 </div>
             </div>
@@ -305,7 +388,7 @@
                     </div>
                     <div class="links">
                         <h4>📍 リンク</h4>
-                        <a href="https://www.naha-airport.co.jp/" target="_blank" class="link-button">那覇空港（公式）</a>
+                        <a href="https://www.naha-airport.co.jp/" target="_blank" class="link-button official">那覇空港（公式）</a>
                         <a href="https://www.google.com/maps/place/%E9%82%A3%E8%A6%87%E7%A9%BA%E6%B8%AF/@26.1958477,127.6457908,17z" target="_blank" class="link-button">那覇空港（地図）</a>
                         <a href="https://tabelog.com/okinawa/A4701/A470103/47000364/" target="_blank" class="link-button secondary">空港食堂（食べログ）</a>
                     </div>
@@ -322,32 +405,32 @@
                 <div class="checklist-card">
                     <h3>🎒 必携アイテム</h3>
                     <ul class="checklist">
-                        <li>長時間対応の抱っこ紐（合計約3時間10分使用）</li>
-                        <li>軽量ベビーカー</li>
-                        <li>日焼け止め・帽子・サングラス</li>
-                        <li>水筒・おむつ・着替え</li>
-                        <li>ビーチサンダル・レジャーシート</li>
+                        <li><input type="checkbox" id="item1"><label for="item1">長時間対応の抱っこ紐（合計約3時間10分使用）</label></li>
+                        <li><input type="checkbox" id="item2"><label for="item2">軽量ベビーカー</label></li>
+                        <li><input type="checkbox" id="item3"><label for="item3">日焼け止め・帽子・サングラス</label></li>
+                        <li><input type="checkbox" id="item4"><label for="item4">水筒・おむつ・着替え</label></li>
+                        <li><input type="checkbox" id="item5"><label for="item5">ビーチサンダル・レジャーシート</label></li>
                     </ul>
                 </div>
                 <div class="checklist-card">
                     <h3>⚠️ 抱っこ紐が必須の場面</h3>
                     <ul class="checklist">
-                        <li>4月30日：船（40分）+ ティーヌ浜（約1時間）</li>
-                        <li>5月1日：大石林山（1.5時間）</li>
+                        <li><input type="checkbox" id="carry1"><label for="carry1">4月30日：船（40分）+ ティーヌ浜（約1時間）</label></li>
+                        <li><input type="checkbox" id="carry2"><label for="carry2">5月1日：大石林山（1.5時間）</label></li>
                     </ul>
                 </div>
                 <div class="checklist-card">
                     <h3>📋 事前予約が必要</h3>
                     <ul class="checklist">
-                        <li>もとぶ元気村「コーラルビュークルージング」</li>
+                        <li><input type="checkbox" id="reserve1"><label for="reserve1">もとぶ元気村「コーラルビュークルージング」</label></li>
                     </ul>
                     <a href="https://m-piazza.com/motobu-village/" target="_blank" class="link-button">予約サイトへ</a>
                 </div>
                 <div class="checklist-card">
                     <h3>🛍️ お土産購入</h3>
                     <ul class="checklist">
-                        <li>ホテル内ショップで前日までに購入 or</li>
-                        <li>5月2日の那覇空港（保安検査前）で購入</li>
+                        <li><input type="checkbox" id="gift1"><label for="gift1">ホテル内ショップで前日までに購入</label></li>
+                        <li><input type="checkbox" id="gift2"><label for="gift2">5月2日の那覇空港（保安検査前）で購入</label></li>
                     </ul>
                 </div>
             </div>
@@ -360,5 +443,7 @@
             <p>&copy; 2027 沖縄家族旅行プラン | 楽しい旅行になりますように！</p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

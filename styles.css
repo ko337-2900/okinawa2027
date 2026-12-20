@@ -189,11 +189,36 @@ body {
     background-color: var(--primary-color);
     color: var(--white);
     padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .day-header h3 {
     font-size: 24px;
     font-weight: 600;
+    margin: 0;
+}
+
+.route-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.route-button:hover {
+    background-color: var(--secondary-light);
+    transform: translateY(-1px);
 }
 
 .day-content {
@@ -339,20 +364,30 @@ body {
 
 .checklist li {
     padding: 8px 0;
-    padding-left: 28px;
     position: relative;
     font-size: 14px;
     color: var(--text-secondary);
     line-height: 1.5;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-.checklist li::before {
-    content: '✓';
-    position: absolute;
-    left: 0;
-    color: var(--success);
-    font-weight: bold;
-    font-size: 16px;
+.checklist input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--success);
+}
+
+.checklist label {
+    cursor: pointer;
+    flex: 1;
+}
+
+.checklist input[type="checkbox"]:checked + label {
+    text-decoration: line-through;
+    opacity: 0.6;
 }
 
 /* フッター */
@@ -367,6 +402,86 @@ body {
 .footer p {
     font-size: 14px;
     opacity: 0.8;
+}
+
+/* カウントダウンタイマー */
+.countdown {
+    margin: 40px auto;
+    max-width: 600px;
+}
+
+.countdown-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.countdown-item {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 80px;
+    backdrop-filter: blur(10px);
+}
+
+.countdown-value {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.countdown-label {
+    font-size: 14px;
+    margin-top: 5px;
+    opacity: 0.8;
+}
+
+/* フォトギャラリー */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.photo-card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.photo-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-4px);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.photo-info {
+    padding: 20px;
+}
+
+.photo-info h3 {
+    font-size: 18px;
+    color: var(--text-color);
+    margin-bottom: 8px;
+}
+
+.photo-info p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.5;
 }
 
 /* レスポンシブ対応 */
