@@ -1,0 +1,405 @@
+/* AWSスタイルのデザインシステム */
+:root {
+    --primary-color: #FF9900;
+    --primary-dark: #EC7211;
+    --secondary-color: #232F3E;
+    --secondary-light: #37475A;
+    --text-color: #16191F;
+    --text-secondary: #545B64;
+    --bg-light: #FAFAFA;
+    --bg-gray: #EAEDED;
+    --border-color: #D5DBDB;
+    --white: #FFFFFF;
+    --success: #1D8102;
+    --warning: #FF9900;
+    --shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    --shadow-hover: 0 4px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Amazon Ember', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--bg-light);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ヘッダー */
+.header {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 16px 0;
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.nav {
+    display: flex;
+    gap: 24px;
+}
+
+.nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: var(--primary-color);
+}
+
+/* ヒーローセクション */
+.hero {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, var(--secondary-light) 100%);
+    color: var(--white);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 24px;
+    margin-bottom: 8px;
+    opacity: 0.9;
+}
+
+.hero-location {
+    font-size: 18px;
+    opacity: 0.8;
+    margin-bottom: 48px;
+}
+
+.hero-features {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    text-align: center;
+}
+
+.feature-icon {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.feature-text {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* セクション */
+.section {
+    padding: 60px 0;
+}
+
+.section-gray {
+    background-color: var(--bg-gray);
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+/* カードグリッド */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+}
+
+.card h3 {
+    font-size: 18px;
+    color: var(--text-color);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* 日程カード */
+.day-card {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    margin-bottom: 32px;
+    overflow: hidden;
+}
+
+.day-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 20px 24px;
+}
+
+.day-header h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.day-content {
+    padding: 32px 24px;
+}
+
+/* タイムライン */
+.timeline {
+    position: relative;
+    padding-left: 100px;
+    margin-bottom: 24px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 70px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: var(--border-color);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -30px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--border-color);
+    border: 2px solid var(--white);
+}
+
+.timeline-item.highlight::before {
+    background-color: var(--primary-color);
+}
+
+.time {
+    position: absolute;
+    left: -100px;
+    width: 60px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.content {
+    font-size: 16px;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.content strong {
+    color: var(--primary-dark);
+}
+
+/* アラート */
+.alert {
+    background-color: #E7F5FF;
+    border-left: 4px solid #0073BB;
+    padding: 16px;
+    margin: 24px 0;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.alert-warning {
+    background-color: #FFF8E1;
+    border-left-color: var(--warning);
+}
+
+/* リンク */
+.links {
+    margin-top: 24px;
+}
+
+.links h4 {
+    font-size: 16px;
+    color: var(--text-color);
+    margin-bottom: 12px;
+}
+
+.link-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 12px;
+    margin-bottom: 8px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.link-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+.link-button.secondary {
+    background-color: var(--secondary-light);
+}
+
+.link-button.secondary:hover {
+    background-color: var(--secondary-color);
+}
+
+/* チェックリスト */
+.checklist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.checklist-card {
+    background: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.checklist-card h3 {
+    font-size: 20px;
+    color: var(--text-color);
+    margin-bottom: 16px;
+}
+
+.checklist {
+    list-style: none;
+    margin-bottom: 16px;
+}
+
+.checklist li {
+    padding: 8px 0;
+    padding-left: 28px;
+    position: relative;
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.checklist li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* フッター */
+.footer {
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 32px 0;
+    margin-top: 60px;
+}
+
+.footer p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+    .hero-features {
+        gap: 24px;
+    }
+
+    .timeline {
+        padding-left: 80px;
+    }
+
+    .time {
+        left: -80px;
+        width: 50px;
+        font-size: 12px;
+    }
+
+    .card-grid,
+    .checklist-grid {
+        grid-template-columns: 1fr;
+    }
+}
