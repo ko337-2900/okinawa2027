@@ -3,21 +3,21 @@
    =========================== */
 
 :root {
-    /* Kiro カラーパレット */
+    /* Kiro カラーパレット - 子供でも見やすい高コントラスト */
     --bg-primary: #0a0a0a;
     --bg-secondary: #1a1a1a;
     --bg-tertiary: #2a2a2a;
     --text-primary: #ffffff;
-    --text-secondary: #b0b0b0;
-    --text-muted: #707070;
-    --accent-purple: #a855f7;
-    --accent-purple-hover: #9333ea;
-    --accent-blue: #3b82f6;
-    --accent-green: #10b981;
-    --accent-yellow: #f59e0b;
-    --accent-red: #ef4444;
-    --border-color: #333333;
-    --border-light: #404040;
+    --text-secondary: #d0d0d0;
+    --text-muted: #909090;
+    --accent-purple: #b87dff;
+    --accent-purple-hover: #a855f7;
+    --accent-blue: #5b9fff;
+    --accent-green: #22c55e;
+    --accent-yellow: #fbbf24;
+    --accent-red: #f87171;
+    --border-color: #3a3a3a;
+    --border-light: #4a4a4a;
     
     /* スペーシング */
     --spacing-xs: 0.5rem;
@@ -41,7 +41,8 @@ body {
     font-family: var(--font-sans);
     background: var(--bg-primary);
     color: var(--text-primary);
-    line-height: 1.6;
+    line-height: 1.8;
+    font-size: 16px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
@@ -156,10 +157,11 @@ body {
 }
 
 .countdown-value {
-    font-size: 2rem;
+    font-size: 2.5rem;
     font-weight: 700;
     color: var(--accent-purple);
     font-family: var(--font-mono);
+    text-shadow: 0 2px 8px rgba(184, 125, 255, 0.4);
 }
 
 .countdown-label {
@@ -274,18 +276,23 @@ body {
 }
 
 .route-button {
-    background: var(--accent-purple);
-    color: var(--text-primary);
-    padding: var(--spacing-xs) var(--spacing-sm);
-    border-radius: 6px;
+    background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    color: #000000;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
     text-decoration: none;
-    font-size: 0.85rem;
-    font-weight: 500;
-    transition: background 0.2s;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    border: 2px solid #fbbf24;
+    box-shadow: 0 2px 8px rgba(251, 191, 36, 0.3);
 }
 
 .route-button:hover {
-    background: var(--accent-purple-hover);
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    border-color: #f59e0b;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(251, 191, 36, 0.5);
 }
 
 .day-content {
@@ -337,42 +344,43 @@ body {
 
 .time {
     min-width: 60px;
-    font-size: 0.85rem;
-    color: var(--text-muted);
+    font-size: 0.9rem;
+    color: var(--accent-purple);
     font-family: var(--font-mono);
+    font-weight: 600;
 }
 
 .content {
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: var(--text-secondary);
+    line-height: 1.8;
 }
 
 .content strong {
     color: var(--text-primary);
+    font-weight: 600;
 }
 
-/* ===========================
-   アラート
-   =========================== */
-
+/* アラート - より分かりやすく */
 .alert {
-    background: rgba(59, 130, 246, 0.1);
-    border: 1px solid var(--accent-blue);
-    border-radius: 6px;
+    background: rgba(91, 159, 255, 0.15);
+    border: 2px solid var(--accent-blue);
+    border-radius: 8px;
     padding: var(--spacing-sm);
     margin: var(--spacing-md) 0;
-    font-size: 0.9rem;
+    font-size: 1rem;
     color: var(--accent-blue);
+    font-weight: 500;
 }
 
 .alert-warning {
-    background: rgba(245, 158, 11, 0.1);
+    background: rgba(251, 191, 36, 0.15);
     border-color: var(--accent-yellow);
     color: var(--accent-yellow);
 }
 
 /* ===========================
-   リンク
+   リンク - 統一デザイン（4歳児でも見やすい）
    =========================== */
 
 .links {
@@ -382,49 +390,73 @@ body {
 }
 
 .links h4 {
-    font-size: 0.9rem;
-    color: var(--text-muted);
+    font-size: 1rem;
+    color: var(--text-primary);
     margin-bottom: var(--spacing-sm);
+    font-weight: 600;
 }
 
 .link-button {
     display: inline-block;
     background: var(--bg-tertiary);
-    border: 1px solid var(--border-color);
-    color: var(--text-secondary);
-    padding: var(--spacing-xs) var(--spacing-sm);
-    border-radius: 6px;
+    border: 2px solid var(--border-light);
+    color: var(--text-primary);
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
     text-decoration: none;
-    font-size: 0.85rem;
-    margin-right: var(--spacing-xs);
-    margin-bottom: var(--spacing-xs);
-    transition: all 0.2s;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-right: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+    transition: all 0.2s ease;
+    cursor: pointer;
 }
 
 .link-button:hover {
-    background: var(--bg-primary);
-    border-color: var(--accent-purple);
-    color: var(--text-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(184, 125, 255, 0.3);
 }
 
+/* 公式サイト - 明るいパープル */
 .link-button.official {
-    background: var(--accent-purple);
-    border-color: var(--accent-purple);
-    color: var(--text-primary);
+    background: linear-gradient(135deg, #b87dff 0%, #a855f7 100%);
+    border-color: #b87dff;
+    color: #ffffff;
+    font-weight: 600;
 }
 
 .link-button.official:hover {
-    background: var(--accent-purple-hover);
+    background: linear-gradient(135deg, #a855f7 0%, #9333ea 100%);
+    border-color: #a855f7;
+    box-shadow: 0 6px 16px rgba(184, 125, 255, 0.5);
 }
 
+/* 地図リンク - 明るいブルー */
+.link-button:not(.official):not(.secondary) {
+    background: linear-gradient(135deg, #5b9fff 0%, #3b82f6 100%);
+    border-color: #5b9fff;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.link-button:not(.official):not(.secondary):hover {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border-color: #3b82f6;
+    box-shadow: 0 6px 16px rgba(91, 159, 255, 0.5);
+}
+
+/* 食べログ - 明るいグリーン */
 .link-button.secondary {
-    background: var(--accent-blue);
-    border-color: var(--accent-blue);
-    color: var(--text-primary);
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    border-color: #22c55e;
+    color: #ffffff;
+    font-weight: 600;
 }
 
 .link-button.secondary:hover {
-    background: #2563eb;
+    background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+    border-color: #16a34a;
+    box-shadow: 0 6px 16px rgba(34, 197, 94, 0.5);
 }
 
 /* ===========================
@@ -711,8 +743,9 @@ body {
         width: 100%;
         text-align: center;
         margin-right: 0;
-        margin-bottom: var(--spacing-xs);
-        padding: var(--spacing-sm);
+        margin-bottom: var(--spacing-sm);
+        padding: 1rem;
+        font-size: 1rem;
     }
     
     .checklist label {
