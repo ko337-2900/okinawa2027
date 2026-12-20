@@ -47,6 +47,17 @@ body {
     -moz-osx-font-smoothing: grayscale;
 }
 
+/* ふりがな（ルビ）のスタイル */
+ruby {
+    ruby-position: over;
+}
+
+rt {
+    font-size: 0.6em;
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
